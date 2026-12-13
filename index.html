@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复习站</title>
+<meta name="claude:search" content="介绍食品化学复习站和食品营养与安全学复习站的单页网站。页面展示两个站的题量、真题年份、考纲模块，复习路径三步法和评分后自动安排复习时间的互动演示，以及功能、外观主题、安装方法和版本历程。暖白底色配陶土橙与深青两种主色，有翻转闪卡、浮动设备和可拖动开关等动效。类似 App 产品落地页。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23c96442%27/%3E%3Cpath d=%27M32 14l15.6 9v18L32 50 16.4 41V23z%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%274%27 stroke-linejoin=%27round%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%276.5%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%274%27/%3E%3C/svg%3E">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f3ec,#1c1b19);--ink:light-dark(#1f1e1c,#f0ede4);--mute:light-dark(#6b665c,#aaa498);--line:light-dark(#e2ddd0,#35322d);--card:light-dark(#fffdf8,#262420);--fc:light-dark(#c96442,#e0835f);--ns:light-dark(#2b7a78,#5fb5ad);--fcb:light-dark(#c96442,#7c3720);--nsb:light-dark(#2b7a78,#1b4f4d);--ok:#34c759}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4.2vw,44px)}
+p{margin:0}a{color:inherit}
+.n{font-family:"Space Grotesk","Noto Sans SC",sans-serif;font-variant-numeric:tabular-nums}
+.band{padding-block:clamp(44px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);font-size:17px;max-width:62ch;margin-top:14px}
+.scroll{overflow-x:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--fc);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ 导航 ============ -->
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px;padding-inline:max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;text-decoration:none;flex:none}
+.duo{display:flex}.duo svg{width:28px;height:28px;border-radius:8px;display:block}.duo svg+svg{margin-left:-8px;box-shadow:0 0 0 2px var(--bg)}
+nav .links{display:flex;gap:4px;margin-left:auto}
+nav .links a{flex:none;text-decoration:none;font-size:15px;padding:8px 12px;border-radius:999px;color:var(--mute);transition:background .2s,color .2s}
+nav .links a:hover{background:color-mix(in srgb,var(--ink) 7%,transparent);color:var(--ink)}
+@media(max-width:760px){nav .wrap{height:auto;flex-wrap:wrap;padding-block:10px;gap:6px}nav .links{margin-left:0;width:100%}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="duo">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#c96442"/><path d="M32 14l15.6 9v18L32 50 16.4 41V23z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="6.5" fill="none" stroke="#fff" stroke-width="4"/><circle cx="47.6" cy="23" r="4" fill="#fff"/></svg>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#2b7a78"/><path d="M32 13l15 5.5v12c0 10-6.5 17-15 21-8.5-4-15-11-15-21v-12z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><ellipse cx="32" cy="31.5" rx="5" ry="9.5" transform="rotate(30 32 31.5)" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M29.5 36.5l5-10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+      </span>
+      复习站
+    </a>
+    <div class="links scroll">
+      <a href="#sites">课程</a><a href="#path">复习路径</a><a href="#srs">间隔复习</a><a href="#features">功能</a><a href="#looks">外观</a><a href="#install">安装</a><a href="#log">版本</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ 首屏 ============ -->
+<style>
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.05}
+.hero h1 small{display:block;font-size:.5em;font-weight:700;color:var(--mute);margin-top:12px;line-height:1.3}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px 10px 12px;border-radius:999px;text-decoration:none;font-weight:700;color:#fff;transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .25s}
+.btn svg{width:28px;height:28px;border-radius:8px;flex:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px currentColor}
+.btn.fc{background:#c96442}.btn.ns{background:#2b7a78}
+.sum{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:30px;color:var(--mute);font-size:15px}
+.sum b{display:block;font-size:30px;color:var(--ink);font-weight:600;line-height:1.1}
+/* 舞台 */
+.stage{position:relative;aspect-ratio:1.2;perspective:1400px}
+.blob{position:absolute;border-radius:50%}
+.b1{width:46%;aspect-ratio:1;left:2%;top:4%;background:color-mix(in srgb,var(--fc) 22%,transparent)}
+.b2{width:38%;aspect-ratio:1;right:0;bottom:2%;background:color-mix(in srgb,var(--ns) 24%,transparent)}
+.mol{position:absolute;width:34%;left:-2%;top:-4%;animation:spin 48s linear infinite;color:var(--fc)}
+.shd{position:absolute;width:20%;right:4%;top:0;color:var(--ns);animation:bob 7s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(14px) rotate(-6deg)}}
+.rig{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.float{position:absolute;inset:0;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.pad{position:absolute;left:2%;top:12%;width:76%;aspect-ratio:4/3;border-radius:28px;background:#151413;padding:12px;box-shadow:0 40px 60px -30px rgba(40,25,10,.55),inset 0 0 0 1.5px #3a3733}
+.scr{position:relative;width:100%;height:100%;border-radius:18px;overflow:hidden;background:var(--bg);display:grid;grid-template-columns:24% 1fr;--acc:var(--fc);transition:--acc .6s}
+.side{background:color-mix(in srgb,var(--acc) 9%,var(--card));padding:12px 10px;display:flex;flex-direction:column;gap:7px;transition:background .6s}
+.side i{display:block;height:8px;border-radius:4px;background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.side i.on{background:var(--acc);transition:background .6s}
+.side .app{display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.side .app span{width:18px;height:18px;border-radius:5px;background:var(--acc);transition:background .6s;flex:none}
+.side .app i{flex:1}
+.main{padding:14px;display:flex;flex-direction:column;gap:10px}
+.mtop{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mute)}
+.mtop b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--acc);font-weight:700;transition:color .6s}
+.dots{display:flex;gap:4px}.dots i{width:6px;height:6px;border-radius:3px;background:color-mix(in srgb,var(--ink) 15%,transparent);transition:all .4s}.dots i.on{width:16px;background:var(--acc)}
+.flip{flex:1;perspective:900px}
+.fin{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.2,.2,1)}
+.flip.back .fin{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);box-shadow:0 1px 0 var(--line),0 8px 20px -12px rgba(0,0,0,.25);display:flex;flex-direction:column;justify-content:center;padding:14px 18px;gap:6px}
+.face.bk{transform:rotateY(180deg)}
+.face em{font-style:normal;font-size:11px;color:var(--acc);font-weight:700;transition:color .6s}
+.face strong{font-size:clamp(18px,2.4vw,28px);font-weight:900;line-height:1.2}
+.face p{font-size:clamp(11px,1.15vw,14px);line-height:1.55;color:var(--ink)}
+.rate{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.rate span{font-size:11px;text-align:center;padding:6px 0;border-radius:8px;background:color-mix(in srgb,var(--ink) 6%,transparent);transition:background .3s,color .3s,transform .3s}
+.rate span.hit{color:#fff;transform:scale(1.04)}
+.rate span.hit.r1{background:#d9534f}.rate span.hit.r2{background:#e0a030}.rate span.hit.r3{background:var(--ok)}
+.phone{position:absolute;right:0;bottom:2%;width:23%;aspect-ratio:9/19;border-radius:24px;background:#151413;padding:6px;box-shadow:0 30px 40px -20px rgba(10,30,30,.6),inset 0 0 0 1.5px #3a3733;transform:translateZ(60px)}
+.ps{width:100%;height:100%;border-radius:19px;background:var(--bg);overflow:hidden;padding:18px 9px 9px;display:flex;flex-direction:column;gap:7px;align-items:center}
+.ps b{font-size:10px;align-self:flex-start;color:var(--ns)}
+.ring{width:76%;aspect-ratio:1}
+.ring circle{fill:none;stroke-width:9}
+.ring .tr{stroke:color-mix(in srgb,var(--ns) 18%,transparent)}
+.ring .pr{stroke:var(--ns);stroke-linecap:round;stroke-dasharray:226;stroke-dashoffset:226;transform:rotate(-90deg);transform-origin:50% 50%;animation:ring 6s ease-in-out infinite}
+@keyframes ring{0%{stroke-dashoffset:226}60%,85%{stroke-dashoffset:56}100%{stroke-dashoffset:226}}
+.ps i{display:block;width:100%;height:16px;border-radius:6px;background:var(--card);box-shadow:0 1px 0 var(--line)}
+.ps i.s{background:color-mix(in srgb,var(--ns) 16%,var(--card))}
+.ps small{font-size:9px;color:var(--mute);line-height:1.3;text-align:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{max-width:620px;width:100%;margin-inline:auto}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1>复习站<small>面向食品化学与食品营养与安全学的真题复习平台</small></h1>
+      <p class="lede">两门课程共用同一套学习引擎：真题按考点归类，依据每次自评结果安排间隔复习，并支持在 iPad、iPhone 与安卓设备上离线使用。</p>
+      <div class="cta">
+        <a class="btn fc" href="https://hzy040122.github.io/foodchem-ipad/" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="rgba(255,255,255,.18)"/><path d="M32 14l15.6 9v18L32 50 16.4 41V23z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="6.5" fill="none" stroke="#fff" stroke-width="4"/><circle cx="47.6" cy="23" r="4" fill="#fff"/></svg>食品化学复习站</a>
+        <a class="btn ns" href="https://hzy040122.github.io/nutrisafety-review/" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="rgba(255,255,255,.18)"/><path d="M32 13l15 5.5v12c0 10-6.5 17-15 21-8.5-4-15-11-15-21v-12z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><ellipse cx="32" cy="31.5" rx="5" ry="9.5" transform="rotate(30 32 31.5)" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M29.5 36.5l5-10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>营养与安全复习站</a>
+      </div>
+      <div class="sum">
+        <span><b class="n" data-count="1446">1446</b>道题</span>
+        <span><b class="n" data-count="32">32</b>个考纲模块</span>
+        <span><b class="n" data-count="200">200</b>个知识点</span>
+        <span><b class="n">2004–26</b>历年真题</span>
+      </div>
+    </div>
+
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <svg class="mol" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round">
+        <path d="M100 40l52 30v60l-52 30-52-30V70z" opacity=".55"/><path d="M100 58l36 21v42l-36 21" opacity=".35"/>
+        <path d="M152 70l30-17M100 40V8M48 130l-30 17" opacity=".55"/>
+        <circle cx="182" cy="53" r="9" fill="currentColor" opacity=".7"/><circle cx="100" cy="8" r="7" fill="currentColor" opacity=".5"/><circle cx="18" cy="147" r="9" fill="currentColor" opacity=".6"/>
+      </svg>
+      <svg class="shd" viewBox="0 0 100 120" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" opacity=".5"><path d="M50 8l38 14v30c0 26-17 44-38 56C29 96 12 78 12 52V22z"/></svg>
+      <div class="rig" id="rig"><div class="float">
+        <div class="pad"><div class="scr" id="scr">
+          <div class="side"><div class="app"><span></span><i></i></div><i class="on" style="width:80%"></i><i style="width:64%"></i><i style="width:72%"></i><i style="width:55%"></i><i style="width:68%"></i><i style="width:48%"></i></div>
+          <div class="main">
+            <div class="mtop"><b id="site">食品化学复习站 · 名解闪卡</b><div class="dots" id="dots"></div></div>
+            <div class="flip" id="flip"><div class="fin">
+              <div class="face"><em id="tagF">名词解释</em><strong id="qF">美拉德反应</strong><p style="color:var(--mute)">回忆释义后翻面</p></div>
+              <div class="face bk"><em id="tagB">参考答案</em><strong id="qB" style="font-size:clamp(14px,1.6vw,18px)">美拉德反应</strong><p id="aB">又称羰氨反应，即指羰基与氨基经缩合、聚合生成类黑色素的反应。</p></div>
+            </div></div>
+            <div class="rate" id="rate"><span class="r1">没掌握</span><span class="r2">模糊</span><span class="r3">已掌握</span></div>
+          </div>
+        </div></div>
+        <div class="phone"><div class="ps">
+          <b>今日计划</b>
+          <svg class="ring" viewBox="0 0 90 90"><circle class="tr" cx="45" cy="45" r="36"/><circle class="pr" cx="45" cy="45" r="36"/></svg>
+          <small>复习路径<br>第 2 步 · 旧题补充</small>
+          <i class="s"></i><i></i><i></i>
+        </div></div>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 两个站 ============ -->
+<style>
+.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:36px}
+.site{color:#fff;border-radius:28px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden}
+.site.fc{background:var(--fcb)}.site.ns{background:var(--nsb)}
+.site::after{content:"";position:absolute;width:60%;aspect-ratio:1;right:-18%;top:-22%;border-radius:50%;background:rgba(255,255,255,.07);pointer-events:none}
+.sh{display:flex;gap:14px;align-items:center}
+.sh svg{width:56px;height:56px;border-radius:16px;flex:none;box-shadow:0 6px 16px -6px rgba(0,0,0,.4)}
+.sh h3{font-size:clamp(22px,2.6vw,28px)}
+.sh p{font-size:14px;opacity:.8}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.big b{display:block;font-size:clamp(30px,4vw,46px);font-weight:600;line-height:1}
+.big span{font-size:14px;opacity:.85}
+.st{font-size:14px;font-weight:700;opacity:.9;margin-bottom:8px}
+.types{display:grid;gap:6px}
+.ty{display:grid;grid-template-columns:3em minmax(0,1fr) 2.6em;gap:10px;align-items:center;font-size:14px}
+.ty i{display:block;height:10px;border-radius:5px;background:rgba(255,255,255,.88);width:0;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+.ty em{font-style:normal;text-align:end;opacity:.85}
+@keyframes grow{to{width:var(--w)}}
+.years{display:flex;align-items:flex-end;gap:3px;height:96px}
+.years i{flex:1;background:rgba(255,255,255,.85);border-radius:3px 3px 0 0;height:0;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards;position:relative}
+.years i:hover{background:#fff}
+.years i:hover::after{content:attr(data-t);position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);font-size:12px;white-space:nowrap;background:rgba(0,0,0,.4);padding:1px 6px;border-radius:6px}
+@keyframes up{to{height:var(--h)}}
+.yl{display:flex;justify-content:space-between;font-size:12px;opacity:.75;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.14)}
+.chips b{font-weight:700;font-size:13px;padding:3px 0;margin-right:4px;opacity:.9}
+.plat{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}
+.plat span{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.4)}
+.open{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.site.fc .open{color:#a8432a}.site.ns .open{color:#1f6260}
+.open:hover{transform:translateX(4px)}
+.acct{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:22px;color:var(--mute);font-size:15px}
+.acct span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:linear-gradient(90deg,var(--fc) 50%,var(--ns) 50%);margin-right:8px;vertical-align:1px}
+@media(max-width:860px){.sites{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sites">
+  <div class="wrap">
+    <h2>两门课程，独立题库</h2>
+    <p class="lede">题目来源于历年真题、题库及考纲笔记，按考纲模块归入对应考点。</p>
+    <div class="sites">
+      <article class="site fc">
+        <div class="sh">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#fff"/><path d="M32 14l15.6 9v18L32 50 16.4 41V23z" fill="none" stroke="#c96442" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="6.5" fill="none" stroke="#c96442" stroke-width="4"/><circle cx="47.6" cy="23" r="4" fill="#c96442"/></svg>
+          <div><h3>食品化学复习站</h3><p class="n">v2.13.20 · 2026 年 12 月 11 日更新</p></div>
+        </div>
+        <div class="big">
+          <div><b class="n" data-count="839">839</b><span>道题</span></div>
+          <div><b class="n" data-count="23">23</b><span>年真题</span></div>
+          <div><b class="n" data-count="53">53</b><span>个知识点</span></div>
+        </div>
+        <div><div class="st">题型分布</div><div class="types" id="tFc"></div></div>
+        <div><div class="st">历年真题收录量</div><div class="years" id="yFc"></div><div class="yl n"><span>2004</span><span>2015</span><span>2026</span></div></div>
+        <div class="chips" id="mFc"></div>
+        <div class="plat"><span>网页</span><span>iPad 主屏幕</span><span>安卓 App</span><a class="open" href="https://hzy040122.github.io/foodchem-ipad/" target="_blank" rel="noopener">进入复习站 →</a></div>
+      </article>
+      <article class="site ns">
+        <div class="sh">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#fff"/><path d="M32 13l15 5.5v12c0 10-6.5 17-15 21-8.5-4-15-11-15-21v-12z" fill="none" stroke="#2b7a78" stroke-width="4" stroke-linejoin="round"/><ellipse cx="32" cy="31.5" rx="5" ry="9.5" transform="rotate(30 32 31.5)" fill="none" stroke="#2b7a78" stroke-width="3.5"/><path d="M29.5 36.5l5-10" stroke="#2b7a78" stroke-width="3" stroke-linecap="round"/></svg>
+          <div><h3>营养与安全复习站</h3><p class="n">v1.28 · 2026 年 12 月 13 日更新</p></div>
+        </div>
+        <div class="big">
+          <div><b class="n" data-count="607">607</b><span>道题</span></div>
+          <div><b class="n" data-count="21">21</b><span>个考纲模块</span></div>
+          <div><b class="n" data-count="147">147</b><span>个知识点</span></div>
+        </div>
+        <div><div class="st">题型分布</div><div class="types" id="tNs"></div></div>
+        <div><div class="st">考纲模块：营养学 11 个，食品安全学 10 个</div><div class="chips" id="mNs"></div></div>
+        <p style="font-size:14px;opacity:.85">收录 2026 年真题（回忆版）。营养学选择题库原无答案，现由 Claude 补充，存疑题目均已标注。</p>
+        <div class="plat"><span>网页</span><span>iPad / iPhone 主屏幕</span><span>安卓 App</span><a class="open" href="https://hzy040122.github.io/nutrisafety-review/" target="_blank" rel="noopener">进入复习站 →</a></div>
+      </article>
+    </div>
+    <div class="acct"><span>单一账号通用</span><span>两门课程进度独立存储</span><span>支持离线使用</span></div>
+  </div>
+</section>
+
+<!-- ============ 复习路径 ============ -->
+<style>
+#path{background:var(--card);border-block:1px solid var(--line)}
+.pw{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:36px}
+.steps{display:grid;gap:10px;position:relative}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;text-align:start;background:none;border:0;padding:14px;border-radius:18px;transition:background .3s}
+.step .k{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;border:2px solid var(--line);color:var(--mute);transition:all .35s}
+.step h3{font-size:19px;font-weight:700;margin-top:8px}
+.step p{color:var(--mute);font-size:15px;margin-top:4px}
+.step[aria-pressed=true]{background:color-mix(in srgb,var(--fc) 9%,transparent)}
+.step[aria-pressed=true] .k{background:var(--fc);border-color:var(--fc);color:#fff}
+.viz{background:var(--bg);border-radius:24px;padding:clamp(18px,3vw,30px);border:1px solid var(--line)}
+.vh{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute);margin-bottom:14px;flex-wrap:wrap}
+.vh b{color:var(--ink)}
+.grid23{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px}
+.yc{position:relative;padding:8px 0 6px;border-radius:10px;text-align:center;font-size:13px;background:color-mix(in srgb,var(--ink) 5%,transparent);color:var(--mute);transition:background .4s,color .4s,transform .4s;transition-delay:var(--d,0s)}
+.yc.on{background:var(--fc);color:#fff}
+.yc.dup::after{content:"";position:absolute;top:4px;right:5px;width:7px;height:7px;border-radius:50%;background:#fff;opacity:0;transition:opacity .4s var(--d,0s)}
+.yc.on.dup::after{opacity:.9}
+.vt{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.vt span{padding:8px 14px;border-radius:12px;font-size:14px;background:color-mix(in srgb,var(--ink) 5%,transparent);color:var(--mute);transition:all .4s;transition-delay:var(--d,0s)}
+.vt span.on{background:var(--ns);color:#fff;transform:translateY(-3px)}
+.vnote{margin-top:16px;font-size:14px;color:var(--mute);min-height:3.2em}
+.rule{margin-top:22px;font-size:15px;color:var(--mute);border-top:1px dashed var(--line);padding-top:16px}
+@media(max-width:860px){.pw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="path">
+  <div class="wrap">
+    <h2>复习路径：三步覆盖一个考点</h2>
+    <p class="lede">系统按优先级排列考点，高频考点优先。今日计划中，同一考点在三步完成前保持不变，中断后可从未完成的步骤继续。</p>
+    <div class="pw">
+      <div class="steps" id="steps">
+        <button class="step" aria-pressed="true" data-s="0"><span class="k">1</span><span><h3>新题锚定</h3><p>以最近一年真题为切入点，把握当前命题方向。</p></span></button>
+        <button class="step" aria-pressed="false" data-s="1"><span class="k">2</span><span><h3>旧题补充</h3><p>补充往年考法，跨年份重复的题目合并显示。</p></span></button>
+        <button class="step" aria-pressed="false" data-s="2"><span class="k">3</span><span><h3>题型转换</h3><p>将同一知识点转换为名解、简答、论述及情境题进行练习。</p></span></button>
+      </div>
+      <div class="viz">
+        <div class="vh"><span>考点示例：<b>美拉德反应</b></span><span id="vstep">第 1 步</span></div>
+        <div class="grid23 n" id="g23"></div>
+        <div class="vt" id="vt"><span>名解</span><span>简答</span><span>论述</span><span>情境题</span></div>
+        <p class="vnote" id="vnote"></p>
+        <p class="rule">冲刺计划中，考点完成复习路径三步，或六成以上题目最近一次评为「掌握」，即视为已完成；判定标准可在设置中调整。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 评分与复习 ============ -->
+<style>
+.sw2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);margin-top:36px;align-items:start}
+.qc{background:var(--card);border-radius:24px;padding:24px;box-shadow:0 1px 0 var(--line),0 24px 40px -30px rgba(60,40,20,.35)}
+.qc em{font-style:normal;font-size:13px;color:var(--fc);font-weight:700}
+.qc h3{font-size:28px;margin:6px 0 8px}
+.qc p{font-size:15px;color:var(--mute)}
+.rb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:20px}
+.rb button{min-height:48px;border-radius:14px;border:0;font-weight:700;color:#fff;transition:transform .2s cubic-bezier(.3,1.6,.5,1),filter .2s}
+.rb button:active{transform:scale(.95)}.rb button:hover{filter:brightness(1.07)}
+.rb .r1{background:#d9534f}.rb .r2{background:#d99a26}.rb .r3{background:#2fa84f}
+.qs{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;font-size:14px;color:var(--mute);flex-wrap:wrap}
+.wb{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--ink) 6%,transparent);transition:all .3s}
+.wb.in{background:#d9534f;color:#fff}
+.reset{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px;font-size:14px;color:var(--mute)}
+.tl{background:var(--card);border-radius:24px;padding:24px 24px 18px;box-shadow:0 1px 0 var(--line)}
+.tl .head{font-size:15px;color:var(--mute);min-height:3.2em}
+.tl .head b{color:var(--ink);font-size:20px;display:block}
+.axis{position:relative;height:92px;margin:22px 8px 0}
+.axis .ln{position:absolute;left:0;right:0;top:46px;height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 10%,transparent)}
+.axis .fill{position:absolute;left:0;top:46px;height:4px;border-radius:2px;background:var(--fc);width:0;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.tick{position:absolute;top:40px;transform:translateX(-50%);text-align:center}
+.tick i{display:block;width:2px;height:16px;margin:0 auto;background:color-mix(in srgb,var(--ink) 18%,transparent)}
+.tick span{display:block;font-size:12px;color:var(--mute);margin-top:6px;white-space:nowrap}
+.tok{position:absolute;top:8px;left:0;transform:translateX(-50%);transition:left .9s cubic-bezier(.3,1.3,.5,1);text-align:center}
+.tok b{display:block;padding:3px 10px;border-radius:10px;background:var(--fc);color:#fff;font-size:13px;white-space:nowrap}
+.tok i{display:block;width:14px;height:14px;border-radius:50%;background:var(--fc);margin:4px auto 0;box-shadow:0 0 0 5px color-mix(in srgb,var(--fc) 25%,transparent)}
+.hist{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;min-height:30px}
+.hist span{font-size:13px;padding:3px 10px;border-radius:999px;color:#fff;animation:pop .35s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+.rules{display:grid;gap:10px;margin-top:20px}
+.rules div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;font-size:15px;align-items:baseline}
+.rules b{font-size:14px;color:#fff;text-align:center;border-radius:8px;padding:2px 0}
+@media(max-width:860px){.sw2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="srs">
+  <div class="wrap">
+    <h2>间隔复习：评分决定下次复习时间</h2>
+    <p class="lede">完成作答后进行自评，系统据此安排下一次复习。下方演示与复习站采用相同的调度规则。</p>
+    <div class="sw2">
+      <div class="qc">
+        <em>名词解释 · 食品化学</em>
+        <h3>水分活度</h3>
+        <p>是指食品中水的蒸汽压与同温度下纯水的饱和蒸汽压的比值。</p>
+        <div class="rb"><button class="r1" data-l="1">没掌握</button><button class="r2" data-l="2">模糊</button><button class="r3" data-l="3">已掌握</button></div>
+        <div class="qs"><span class="wb" id="wb">错题本</span><span id="cnt">尚未评分</span><button class="reset" id="rs">重置</button></div>
+      </div>
+      <div class="tl">
+        <p class="head" id="th"><b>请选择评分</b>下次复习时间将标注在时间轴上。</p>
+        <div class="axis" id="axis"><div class="ln"></div><div class="fill" id="fill"></div><div class="tok" id="tok"><b id="tokb">今天</b><i></i></div></div>
+        <div class="hist" id="hist"></div>
+        <div class="rules">
+          <div><b style="background:#d9534f">没掌握</b><span>10 分钟后再次出现，并加入错题本。</span></div>
+          <div><b style="background:#d99a26">模糊</b><span>安排次日复习，并加入错题本。</span></div>
+          <div><b style="background:#2fa84f">已掌握</b><span>按连续掌握次数，依次间隔 2、4、7、15、30 天复习；连续两次评为掌握后移出错题本。</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 功能 ============ -->
+<style>
+#features{background:var(--ink);color:var(--bg)}
+#features .lede{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:40px}
+.col h3{font-size:22px;display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:2px solid currentColor}
+.col h3 svg{width:28px;height:28px;flex:none}
+.col:nth-child(odd) h3{color:light-dark(#e0835f,#c96442)}.col:nth-child(even) h3{color:light-dark(#5fb5ad,#2b7a78)}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 14%,transparent);transition:padding .25s}
+.col li:hover{padding-left:6px}
+.col li b{display:block;font-weight:700;font-size:16px}
+.col li span{font-size:14px;color:color-mix(in srgb,var(--bg) 66%,transparent)}
+.why{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.why i{font-style:normal;font-size:12px;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--bg) 12%,transparent);color:var(--bg)}
+@media(max-width:1000px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.fg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="features">
+  <div class="wrap">
+    <h2>功能概览</h2>
+    <p class="lede">两个复习站功能一致，覆盖考点理解、专项训练、查漏补缺与考前冲刺各阶段。</p>
+    <div class="fg">
+      <div class="col">
+        <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M4 7c4-2 8-2 12 1 4-3 8-3 12-1v18c-4-2-8-2-12 1-4-3-8-3-12-1z"/><path d="M16 8v18"/></svg>学习</h3>
+        <ul>
+          <li><b>知识点</b><span>按考纲模块编排，各考点关联相应真题</span></li>
+          <li><b>知识结构图</b><span>以图示呈现各章知识框架</span></li>
+          <li><b>图解</b><span>分步图示主要反应机理</span></li>
+          <li><b>易混对比</b><span>并列比较易混淆概念</span></li>
+          <li><b>考前速查手册</b><span>汇总各考点要点，便于考前速览</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5l6 6-14 14H7v-6z"/><path d="M17 9l6 6"/></svg>练习</h3>
+        <ul>
+          <li><b>专项练习 · 每日自测</b><span>按模块、题型组题，或每日定量自测</span></li>
+          <li><b>名解闪卡</b><span>正面为术语、背面为释义，每组数量可调</span></li>
+          <li><b>大题背诵模式</b><span>提供逐句首字提示，辅助主观题默写</span></li>
+          <li><b>模拟卷</b><span>支持限时作答与主观题按要点评分，作答进度自动保存</span></li>
+          <li><b>背真题</b><span>按年份呈现整套真题，答案可展开或收起</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="14" cy="14" r="8"/><path d="M20 20l7 7M11 14h6"/></svg>诊断</h3>
+        <ul>
+          <li><b>错题本</b><span>按错因分类记录错题</span><div class="why"><i>概念不清</i><i>会但写不出</i><i>漏要点</i><i>记混了</i><i>审题错</i></div></li>
+          <li><b>睡前五分钟回顾</b><span>集中回顾当日评为「没掌握」「模糊」的题目</span></li>
+          <li><b>学习周报 · 进度</b><span>定位薄弱模块，为下周学习安排提供依据</span></li>
+          <li><b>冲刺计划</b><span>依据考试日期每日分配考点，进度滞后时自动重新分配</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="6" y="3" width="20" height="26" rx="4"/><path d="M13 24h6"/></svg>多端</h3>
+        <ul>
+          <li><b>账号同步</b><span>登录后学习进度跨设备同步</span></li>
+          <li><b>离线可用</b><span>添加至主屏幕后可离线使用</span></li>
+          <li><b>笔记 · 朗读 · 检索</b><span>逐题笔记（实时保存）、语音朗读与全站检索</span></li>
+          <li><b>每日学习提醒</b><span>安卓 App 根据复习路径完成情况推送提醒</span></li>
+          <li><b>触感反馈</b><span>评分及切换开关时提供震动反馈</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 外观 ============ -->
+<style>
+.lk{display:flex;align-items:center;gap:16px;margin-top:22px;flex-wrap:wrap}
+.lk label{font-weight:700}
+.pill{position:relative;width:66px;height:30px;border-radius:999px;background:color-mix(in srgb,var(--ink) 16%,transparent);border:0;padding:0;touch-action:none;transition:background .3s;flex:none}
+.pill[aria-checked=true]{background:var(--ok)}
+.pill .kn{position:absolute;top:3px;left:3px;width:38px;height:24px;border-radius:999px;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:left .35s cubic-bezier(.3,1.4,.5,1),transform .2s,width .2s}
+.pill[aria-checked=true] .kn{left:25px}
+.pill.hold .kn{transform:scale(1.18,1.32);background:rgba(255,255,255,.75);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 4px 12px rgba(0,0,0,.25)}
+.lk span{color:var(--mute);font-size:15px}
+.looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:28px}
+.look h3{font-size:19px;font-weight:700;margin-top:14px}
+.look p{font-size:14px;color:var(--mute);margin-top:4px}
+.mk{aspect-ratio:4/3;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:10px;overflow:hidden;position:relative;transition:background .5s,color .5s;--t:#1f1e1c;--s:#6b665c;color:var(--t)}
+.mk .c{border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;transition:background .5s,box-shadow .5s,border-color .5s}
+.mk .c b{font-size:14px}
+.mk .bar{height:8px;border-radius:4px;background:rgba(127,127,127,.2);overflow:hidden}
+.mk .bar i{display:block;height:100%;width:62%;border-radius:4px;background:#c96442}
+.mk .row{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.mini{width:40px;height:22px;border-radius:999px;background:var(--ok);position:relative;flex:none}
+.mini::after{content:"";position:absolute;top:2px;right:2px;width:26px;height:18px;border-radius:999px;background:#fff}
+/* 液态玻璃 */
+.mk.g{background:radial-gradient(circle at 20% 15%,#f2a57f,transparent 55%),radial-gradient(circle at 85% 90%,#6fc2b8,transparent 55%),#efe6dc}
+.mk.g .c{background:rgba(255,255,255,.5);backdrop-filter:blur(10px) saturate(1.4);-webkit-backdrop-filter:blur(10px) saturate(1.4);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 8px 20px -12px rgba(0,0,0,.3)}
+.mk.g .orb{position:absolute;width:70px;height:70px;border-radius:50%;background:#c96442;right:18px;top:30px;opacity:.55}
+/* 现代 */
+.mk.m{background:#f5f3ec}
+.mk.m .c{background:#fffdf8;box-shadow:0 1px 0 #e2ddd0,0 6px 14px -10px rgba(0,0,0,.25);border-radius:12px}
+/* Material */
+.mk.a{background:#fff8f5}
+.mk.a .c{background:#f6e4da;border-radius:24px}
+.mk.a .mini{background:#a8432a;width:44px;height:24px}
+.mk.a .mini::after{width:16px;height:16px;top:4px;right:4px;border-radius:50%}
+.mk.a .bar i{background:#a8432a}
+.looks.dk .mk{--t:#f0ede4;--s:#aaa498}
+.looks.dk .mk.g{background:radial-gradient(circle at 20% 15%,#7c3720,transparent 55%),radial-gradient(circle at 85% 90%,#1b4f4d,transparent 55%),#1c1b19}
+.looks.dk .mk.g .c{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.looks.dk .mk.m{background:#1c1b19}.looks.dk .mk.m .c{background:#262420;box-shadow:0 1px 0 #35322d}
+.looks.dk .mk.a{background:#1f1a17}.looks.dk .mk.a .c{background:#432a20}.looks.dk .mk.a .mini{background:#dc8b66}.looks.dk .mk.a .bar i{background:#dc8b66}
+@media(max-width:760px){.looks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="looks">
+  <div class="wrap">
+    <h2>界面主题</h2>
+    <p class="lede">提供三种界面风格，均支持浅色与深色模式，可在「设置 → 外观」中切换。液态玻璃风格采用 iPadOS 26 样式开关，按住时呈现玻璃质感，并支持拖动。</p>
+    <div class="lk"><label for="pl" id="pll">深色模式</label><button class="pill" id="pl" role="switch" aria-checked="false" aria-labelledby="pll"><span class="kn"></span></button><span>可点击或拖动切换</span></div>
+    <div class="looks" id="looksG">
+      <div class="look"><div class="mk g"><div class="orb"></div><div class="c"><b>今日计划</b><div class="bar"><i></i></div></div><div class="c"><div class="row"><span>触感反馈</span><span class="mini"></span></div></div><div class="c"><div class="row"><span>复习路径</span><span style="opacity:.6">第 2 步</span></div><div class="bar"><i style="width:40%"></i></div></div></div><h3>液态玻璃</h3><p>卡片、顶栏与按钮采用半透明磨砂效果。</p></div>
+      <div class="look"><div class="mk m"><div class="c"><b>今日计划</b><div class="bar"><i></i></div></div><div class="c"><div class="row"><span>触感反馈</span><span class="mini"></span></div></div><div class="c"><div class="row"><span>复习路径</span><span style="opacity:.6">第 2 步</span></div><div class="bar"><i style="width:40%"></i></div></div></div><h3>现代</h3><p>扁平卡片设计，层次简洁清晰。</p></div>
+      <div class="look"><div class="mk a"><div class="c"><b>今日计划</b><div class="bar"><i></i></div></div><div class="c"><div class="row"><span>触感反馈</span><span class="mini"></span></div></div><div class="c"><div class="row"><span>复习路径</span><span style="opacity:.6">第 2 步</span></div><div class="bar"><i style="width:40%"></i></div></div></div><h3>Material</h3><p>遵循 Material Design 的大圆角色块与控件。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 安装 ============ -->
+<style>
+#install{background:var(--card);border-block:1px solid var(--line)}
+.ig{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);margin-top:36px}
+.ib{border-radius:24px;padding:clamp(20px,3vw,32px);background:var(--bg);border:1px solid var(--line)}
+.ib h3{font-size:22px}
+.ib>p{color:var(--mute);font-size:15px;margin-top:6px}
+.ol{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px;counter-reset:s}
+.ol li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;counter-increment:s}
+.ol li::before{content:counter(s);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--ns);color:#fff;font-family:"Space Grotesk",sans-serif}
+.ol li b{display:block}.ol li span{font-size:14px;color:var(--mute)}
+.ib.an .ol li::before{background:var(--fc)}
+.dl{display:inline-flex;align-items:center;min-height:46px;margin-top:22px;padding:8px 20px;border-radius:999px;background:var(--fc);color:#fff;font-weight:700;text-decoration:none}
+@media(max-width:860px){.ig{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="install">
+  <div class="wrap">
+    <h2>安装与使用</h2>
+    <p class="lede">网页版可直接访问；添加至主屏幕后以全屏应用形式运行，并支持离线使用。</p>
+    <div class="ig">
+      <div class="ib">
+        <h3>iPad / iPhone</h3>
+        <p>两个复习站均适用。</p>
+        <ol class="ol">
+          <li><span><b>使用 Safari 访问网址</b><span>食品化学：hzy040122.github.io/foodchem-ipad<br>营养与安全：hzy040122.github.io/nutrisafety-review</span></span></li>
+          <li><span><b>分享 → 添加到主屏幕</b><span>点击地址栏旁的分享按钮，选择「添加到主屏幕」。</span></span></li>
+          <li><span><b>联网状态下首次启动</b><span>侧栏底部显示「已可离线使用」即安装完成。</span></span></li>
+          <li><span><b>版本更新</b><span>发布新版本时将弹出提示，更新后学习进度保留。</span></span></li>
+        </ol>
+      </div>
+      <div class="ib an">
+        <h3>安卓</h3>
+        <p>两个复习站均提供安卓版本，支持离线使用与每日学习提醒，可同时安装。</p>
+        <ol class="ol">
+          <li><span><b>下载安装包</b><span>食品化学 v2.13.20；营养与安全 v1.28。</span></span></li>
+          <li><span><b>覆盖安装</b><span>更新时直接覆盖安装，学习进度保留。</span></span></li>
+        </ol>
+        <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="dl" href="https://hzy040122.github.io/foodchem-ipad/android/FoodChemReview.apk" target="_blank" rel="noopener">食品化学 App</a><a class="dl" style="background:var(--ns)" href="https://hzy040122.github.io/nutrisafety-review/android/NutriSafetyReview.apk" target="_blank" rel="noopener">营养与安全 App</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 版本 ============ -->
+<style>
+.lg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:end}
+.chart{display:flex;align-items:flex-end;gap:4px;height:220px;padding-top:28px}
+.day{flex:1;display:flex;flex-direction:column-reverse;height:100%;position:relative}
+.day i{display:block;border-radius:3px;margin-top:2px;height:0;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--dl,0s)}
+.day i.f{background:var(--fc)}.day i.s{background:var(--ns)}
+.day em{position:absolute;bottom:calc(var(--top) + 6px);left:50%;transform:translateX(-50%);font-style:normal;font-size:12px;font-weight:700;color:var(--fc)}
+.dx{position:relative;height:26px;font-size:12px;color:var(--mute);margin-top:6px;border-top:1px solid var(--line);padding-top:6px}
+.key{display:flex;gap:18px;font-size:14px;color:var(--mute);margin-top:12px;flex-wrap:wrap}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c)}
+.ms{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.ms li{position:relative;padding:0 0 16px 20px}
+.ms li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--c,var(--fc));box-shadow:0 0 0 4px var(--bg)}
+.ms time{font-size:13px;color:var(--mute)}
+.ms b{display:block;font-weight:500;font-size:15px;line-height:1.5}
+</style>
+<section class="band" id="log">
+  <div class="wrap">
+    <h2>26 天发布 108 个版本</h2>
+    <p class="lede">自 11 月 18 日上线至 12 月 13 日，食品化学复习站共发布 79 个版本，营养与安全复习站共发布 29 个版本，所有变更均记录于站内更新日志。</p>
+    <div class="lg">
+      <div>
+        <div class="chart" id="chart"></div>
+        <div class="dx n" id="dx"></div>
+        <div class="key"><span style="--c:var(--fc)">食品化学</span><span style="--c:var(--ns)">营养与安全</span><span>每日发布版本数</span></div>
+      </div>
+      <ul class="ms">
+        <li><time class="n">11 月 18 日 · v1.0</time><b>食品化学复习站上线：11 个考纲模块，2004–2026 年真题</b></li>
+        <li><time class="n">11 月 26 日 · v2.12</time><b>名解闪卡正式上线，支持自定义每组数量</b></li>
+        <li style="--c:var(--ns)"><time class="n">11 月 28 日</time><b>营养与安全复习站上线，与食品化学复习站共用学习引擎</b></li>
+        <li><time class="n">12 月 9 日 · v2.13.14</time><b>设置页顶栏采用 iPadOS 26 样式与液态玻璃按钮</b></li>
+        <li style="--c:var(--ns)"><time class="n">12 月 10 日 · v1.27</time><b>模拟卷新增「背真题」</b></li>
+        <li><time class="n">12 月 11 日 · v2.13.20</time><b>修复 8 项问题，新增模拟卷作答进度自动保存</b></li>
+        <li style="--c:var(--ns)"><time class="n">12 月 13 日 · v1.28</time><b>营养与安全复习站推出安卓 App</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<style>
+footer{background:var(--ink);color:var(--bg)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
+footer h3{font-size:16px;font-weight:700;margin-bottom:10px}
+footer p,footer li{font-size:14px;color:color-mix(in srgb,var(--bg) 70%,transparent)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--bg);text-decoration:underline}
+.fb{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;margin-bottom:12px;color:var(--bg)}
+.fb .duo svg+svg{box-shadow:0 0 0 2px var(--ink)}
+.cp{grid-column:1/-1;border-top:1px solid color-mix(in srgb,var(--bg) 15%,transparent);padding-top:18px;font-size:13px}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <div class="fb"><span class="duo">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#c96442"/><path d="M32 14l15.6 9v18L32 50 16.4 41V23z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="32" r="6.5" fill="none" stroke="#fff" stroke-width="4"/><circle cx="47.6" cy="23" r="4" fill="#fff"/></svg>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#2b7a78"/><path d="M32 13l15 5.5v12c0 10-6.5 17-15 21-8.5-4-15-11-15-21v-12z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><ellipse cx="32" cy="31.5" rx="5" ry="9.5" transform="rotate(30 32 31.5)" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M29.5 36.5l5-10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+      </span>复习站</div>
+      <p>内容来源包括历年真题、考纲笔记、题库及相关复习资料。答案均注明出处，存疑内容已单独标注；如发现错误，欢迎向维护者反馈。</p>
+    </div>
+    <div><h3>访问</h3><ul>
+      <li><a href="https://hzy040122.github.io/foodchem-ipad/" target="_blank" rel="noopener">食品化学复习站</a></li>
+      <li><a href="https://hzy040122.github.io/nutrisafety-review/" target="_blank" rel="noopener">营养与安全复习站</a></li>
+      <li><a href="https://hzy040122.github.io/foodchem-ipad/android/FoodChemReview.apk" target="_blank" rel="noopener">食品化学安卓 App</a></li><li><a href="https://hzy040122.github.io/nutrisafety-review/android/NutriSafetyReview.apk" target="_blank" rel="noopener">营养与安全安卓 App</a></li>
+    </ul></div>
+    <div><h3>源代码</h3><ul>
+      <li><a href="https://github.com/HZY040122/foodchem-ipad" target="_blank" rel="noopener">foodchem-ipad</a></li>
+      <li><a href="https://github.com/HZY040122/nutrisafety-review" target="_blank" rel="noopener">nutrisafety-review</a></li>
+    </ul></div>
+    <p class="cp">介绍页由 Claude 制作 · 数据截至 2026 年 12 月 13 日</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- 数字滚动 ---------- */
+const countUp=el=>{const t=+el.dataset.count;if(still||!t)return;const t0=performance.now(),D=1100;const f=n=>{const p=Math.min(1,(n-t0)/D),e=1-(1-p)**3;el.textContent=Math.round(t*e);if(p<1)requestAnimationFrame(f)};el.textContent='0';requestAnimationFrame(f)};
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){countUp(e.target);cio.unobserve(e.target)}}),{threshold:.6});
+$$('[data-count]').forEach(el=>cio.observe(el));
+
+/* ---------- 两个站的数据 ---------- */
+const TF=[['名解',237],['选择',178],['简答',155],['填空',147],['判断',72],['论述',36],['分析',14]];
+const TN=[['选择',221],['名解',217],['简答',111],['判断',54],['论述',4]];
+const types=(id,a)=>{const m=Math.max(...a.map(x=>x[1]));$(id).innerHTML=a.map(([n,v],i)=>`<div class="ty"><span>${n}</span><i style="--w:${Math.max(2,v/m*100)}%;animation-delay:${.15+i*.07}s"></i><em class="n">${v}</em></div>`).join('')};
+types('#tFc',TF);types('#tNs',TN);
+const YR=[59,61,63,44,18,56,57,37,49,49,39,21,38,40,38,17,24,23,26,19,17,17,27];
+const ym=Math.max(...YR);
+$('#yFc').innerHTML=YR.map((v,i)=>`<i style="--h:${v/ym*100}%;animation-delay:${.3+i*.03}s" data-t="${2004+i} 年 · ${v} 题"></i>`).join('');
+$('#mFc').innerHTML='<b>11 章</b>'+'绪论 水分 碳水化合物 蛋白质 脂类 维生素 矿物质 酶 色素 风味 食品添加剂'.split(' ').map(x=>`<span>${x}</span>`).join('');
+const NY='营养学绪论 能量 蛋白质 脂类 碳水化合物 维生素 矿物质与水 食物营养价值 特殊人群营养 营养与慢性病 公共营养'.split(' ');
+const AQ='安全学绪论与评价 生物性污染 环境污染 化学性污染 天然有毒物质 包装材料与容器 加工过程与非热力杀菌 主要食品安全分析 食品安全热点 食品安全法'.split(' ');
+$('#mNs').innerHTML=NY.map(x=>`<span>${x}</span>`).join('')+AQ.map(x=>`<span style="background:rgba(255,255,255,.26)">${x}</span>`).join('');
+
+/* ---------- 首屏闪卡 ---------- */
+const CARDS=[
+ ['fc','美拉德反应','又称羰氨反应，即指羰基与氨基经缩合、聚合生成类黑色素的反应。',3],
+ ['ns','生物富集作用','又叫生物浓缩，是指生物将环境中低浓度的化学物质，通过食物链的转运和蓄积达到高浓度。',2],
+ ['fc','水分活度','是指食品中水的蒸汽压与同温度下纯水的饱和蒸汽压的比值。',3],
+ ['ns','营养质量指数','食物中某种营养素的满足一日所需的程度与能量满足一日所需的程度的比值。',1],
+ ['fc','淀粉糊化','淀粉粒在适当温度下，破坏结晶区弱的氢键，在水中溶胀，分裂，胶束则全部崩溃，形成均匀的糊状溶液的过程。',2],
+ ['ns','食物热效应','是指人体摄取食物过程中所引起的能量消耗额外增加的现象。',3]];
+const scr=$('#scr'),flip=$('#flip'),dots=$('#dots'),rates=$$('#rate span');
+dots.innerHTML=CARDS.map(()=>'<i></i>').join('');
+let ci=0;
+const show=i=>{const [s,q,a]=CARDS[i];scr.style.setProperty('--acc',s==='fc'?'var(--fc)':'var(--ns)');$('#site').textContent=(s==='fc'?'食品化学复习站':'营养与安全复习站')+' · 名解闪卡';$('#qF').textContent=q;$('#qB').textContent=q;$('#aB').textContent=a;[...dots.children].forEach((d,j)=>d.classList.toggle('on',j===i))};
+show(0);
+if(!still){
+  const cycle=()=>{flip.classList.remove('back');rates.forEach(r=>r.classList.remove('hit'));
+    setTimeout(()=>{ci=(ci+1)%CARDS.length;show(ci)},420);
+    setTimeout(()=>flip.classList.add('back'),2000);
+    setTimeout(()=>rates[CARDS[ci][3]-1].classList.add('hit'),3500)};
+  setTimeout(()=>flip.classList.add('back'),1400);
+  setTimeout(()=>rates[2].classList.add('hit'),2800);
+  setInterval(cycle,5200);
+  const stage=$('#stage'),rig=$('#rig');
+  stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;rig.style.setProperty('--ry',(x*14).toFixed(2)+'deg');rig.style.setProperty('--rx',(-y*10).toFixed(2)+'deg')});
+  stage.addEventListener('pointerleave',()=>{rig.style.setProperty('--ry','0deg');rig.style.setProperty('--rx','0deg')});
+}
+
+/* ---------- 复习路径演示 ---------- */
+const g23=$('#g23'),DUP=[2004,2006,2010,2013,2018];
+g23.innerHTML=YR.map((_,i)=>{const y=2004+i;return `<div class="yc${DUP.includes(y)?' dup':''}" style="--d:${(22-i)*.025}s">${y}</div>`}).join('');
+const ycs=[...g23.children],vts=$$('#vt span');
+vts.forEach((s,i)=>s.style.setProperty('--d',i*.12+'s'));
+const NOTE=['以 2026 年真题为起点，明确当前考查方式。','回溯 2004–2025 年真题；标有白点的年份含重复题目，合并计为一题。','同一知识点以名解、简答、论述、情境题四种题型交叉练习。'];
+let ps=0,auto=true;
+const setStep=s=>{ps=s;$$('.step').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===s));
+  ycs.forEach((c,i)=>c.classList.toggle('on',s===0?i===22:s>=1));
+  vts.forEach(v=>v.classList.toggle('on',s===2));
+  $('#vstep').textContent='第 '+(s+1)+' 步';$('#vnote').textContent=NOTE[s]};
+setStep(0);
+$('#steps').addEventListener('click',e=>{const b=e.target.closest('.step');if(!b)return;auto=false;setStep(+b.dataset.s)});
+if(!still)setInterval(()=>{if(auto)setStep((ps+1)%3)},3600);
+
+/* ---------- 评分与复习时间 ---------- */
+const MARKS=[[0,'今天'],[1,'1 天'],[2,'2 天'],[4,'4 天'],[7,'7 天'],[15,'15 天'],[30,'30 天']];
+const pos=d=>Math.sqrt(d/30)*100;
+const axis=$('#axis');
+axis.insertAdjacentHTML('beforeend',MARKS.map(([d,t])=>`<div class="tick" style="left:${pos(d)}%"><i></i><span class="n">${t}</span></div>`).join(''));
+let st={c:0,w:0,n:0};
+const COL={1:'#d9534f',2:'#d99a26',3:'#2fa84f'},NAME={1:'没掌握',2:'模糊',3:'已掌握'};
+const rate=l=>{st.n++;let d,txt,sub;
+  if(l===1){st.c=0;st.w=1;d=.007;txt='10 分钟后';sub='短时间内再次出现，并加入错题本。'}
+  else if(l===2){st.c=0;st.w=1;d=1;txt='明天';sub='连续掌握次数清零，安排次日复习，并加入错题本。'}
+  else{st.c++;d=[2,4,7,15,30][Math.min(st.c-1,4)];if(st.c>=2)st.w=0;txt=d+' 天后';sub=`已连续掌握 ${st.c} 次，复习间隔延长至 ${d} 天。`+(st.c>=2?'已移出错题本。':st.w?'再次评为掌握后将移出错题本。':'')}
+  $('#tok').style.left=pos(d)+'%';$('#fill').style.width=pos(d)+'%';$('#tokb').textContent=txt;
+  $('#th').innerHTML='';const b=document.createElement('b');b.textContent='下次复习：'+txt;$('#th').append(b,sub);
+  $('#wb').classList.toggle('in',!!st.w);$('#cnt').textContent=`已评分 ${st.n} 次`;
+  const h=$('#hist');if(h.children.length>=10)h.firstElementChild.remove();
+  h.insertAdjacentHTML('beforeend',`<span style="background:${COL[l]}">${NAME[l]}</span>`)};
+$$('.rb button').forEach(b=>b.addEventListener('click',()=>rate(+b.dataset.l)));
+$('#rs').addEventListener('click',()=>{st={c:0,w:0,n:0};$('#tok').style.left='0%';$('#fill').style.width='0';$('#tokb').textContent='今天';$('#th').innerHTML='<b>请选择评分</b>下次复习时间将标注在时间轴上。';$('#wb').classList.remove('in');$('#cnt').textContent='尚未评分';$('#hist').innerHTML=''});
+
+/* ---------- 可拖动的胶囊开关 ---------- */
+const pl=$('#pl'),kn=pl.querySelector('.kn'),lg=$('#looksG');
+const setPl=on=>{pl.setAttribute('aria-checked',on);lg.classList.toggle('dk',on)};
+try{if(matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light')setPl(true)}catch(e){}
+let drag=null;
+pl.addEventListener('pointerdown',e=>{drag={x:e.clientX,on:pl.getAttribute('aria-checked')==='true',moved:false};pl.classList.add('hold');pl.setPointerCapture(e.pointerId)});
+pl.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>3)drag.moved=true;if(!drag.moved)return;const base=drag.on?25:3;const x=Math.max(3,Math.min(25,base+dx));kn.style.transition='transform .2s';kn.style.left=x+'px';pl.style.background=`color-mix(in srgb,var(--ok) ${(x-3)/22*100}%,color-mix(in srgb,var(--ink) 16%,transparent))`});
+const end=e=>{if(!drag)return;pl.classList.remove('hold');let on;if(drag.moved){const x=parseFloat(kn.style.left)||3;on=x>14}else on=!drag.on;kn.style.left='';kn.style.transition='';pl.style.background='';setPl(on);drag=null};
+pl.addEventListener('pointerup',end);pl.addEventListener('pointercancel',end);
+pl.addEventListener('click',e=>e.preventDefault());
+pl.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();setPl(pl.getAttribute('aria-checked')!=='true')}});
+
+/* ---------- 版本发布图 ---------- */
+const days=[];for(let i=0;i<26;i++){const d=new Date(2026,10,18+i);days.push((d.getMonth()+1)+'-'+d.getDate())}
+const F={'11-18':1,'11-19':1,'11-20':1,'11-21':3,'11-22':6,'11-23':1,'11-24':4,'11-25':19,'11-26':19,'11-27':5,'11-28':1,'11-29':1,'11-30':2,'12-3':3,'12-8':4,'12-9':3,'12-10':4,'12-11':1};
+const N={'11-28':5,'11-30':3,'12-2':1,'12-3':7,'12-8':4,'12-9':3,'12-10':5,'12-13':1};
+const MX=19;
+$('#dx').innerHTML=[[0,'11/18'],[7,'11/25'],[14,'12/2'],[25,'12/13']].map(([i,t])=>`<span style="position:absolute;left:${(i+.5)/26*100}%;transform:translateX(-50%)">${t}</span>`).join('');
+$('#chart').innerHTML=days.map((k,i)=>{const f=F[k]||0,s=N[k]||0,t=f+s;const lab=t>=10?`<em class="n" style="--top:${t/MX*86}%">${t}</em>`:'';
+  return `<div class="day" title="${k.replace('-','月')}日：食品化学 ${f} 个，营养与安全 ${s} 个">${f?`<i class="f" style="--h:${f/MX*86}%;--dl:${i*.03}s"></i>`:''}${s?`<i class="s" style="--h:${s/MX*86}%;--dl:${i*.03+.1}s"></i>`:''}${lab}</div>`}).join('');
+}
+</script>
+</body>
+</html>
