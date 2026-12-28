@@ -1,0 +1,4 @@
+字体说明
+xiaowei.woff2：站酷小薇体 ZCOOL XiaoWei，SIL Open Font License 1.1，已裁剪为本页用到的字
+punct.woff2：思源宋体 Noto Serif SC 的标点，SIL Open Font License 1.1
+https://openfontlicense.org
